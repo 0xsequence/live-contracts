@@ -210,3 +210,8 @@
 - name: Berachain
   chainId: 80094
   rpcUrl: "https://nodes.sequence.app/berachain/{{RPC_BUILDER_KEY}}"
+
+- name: X Layer
+  chainId: 196
+  rpcUrl: "https://nodes.sequence.app/xlayer/{{RPC_BUILDER_KEY}}"
+  onlyJobs: ["trails-*"]
