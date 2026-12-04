@@ -1,1 +1,4 @@
 *       @0xsequence/research
+
+# Workflows, Dependabot and the CI security gates.
+/.github/ @0xsequence/research @0xsequence/core
